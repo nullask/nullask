@@ -65,4 +65,4 @@ Then give its URL to your agent as the RPC URL. Keep your agent code.
 - The proxy hides prices on Ethereum. The [full list of limits](https://github.com/nullask/nullask-mcp#limits-of-the-proxy) is in its README.
 - The sealed runtime, confidential payments and on-chain limits are in progress.
 
-<p align="center"><sub>Apache-2.0 &nbsp;·&nbsp; <a href="https://dapp.nullask.com">App</a> &nbsp;·&nbsp; <a href="https://docs.nullask.com">Docs</a></sub></p>
+<p align="center"><sub>Apache-2.0 &nbsp;·&nbsp; <a href="https://dapp.nullask.com">App</a> &nbsp;·&nbsp; <a href="https://docs.nullask.com">Docs</a> &nbsp;·&nbsp; <a href="https://x.com/nullaskcom">X</a></sub></p>
