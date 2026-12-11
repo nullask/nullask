@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 516" role="img" aria-label="A list of 8 price requests. One of them is real.">
+<style>
+text{font:500 25px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;fill:#dcd6c0}
+.t{font-size:19px;letter-spacing:.06em;fill:#8a9486}.n{fill:#5c6860}.g{fill:#74e0a0}.y{fill:#f2c46d}
+.row{animation:in 10s infinite both}.hit{animation:hit 10s infinite both}.ask{animation:ask 10s infinite both}
+@keyframes in{0%{opacity:0;transform:translateX(-18px)}4%,94%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes hit{0%,54%{opacity:0}58%,94%{opacity:1}100%{opacity:0}}
+@keyframes ask{0%,6%{opacity:0}10%,50%{opacity:1}54%,100%{opacity:0}}
+.p{animation:p 2s infinite}@keyframes p{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.ask{opacity:0}}
+</style>
+<rect x="1" y="1" width="1278" height="514" fill="#0b100d" stroke="#253029" stroke-width="2"/>
+<path d="M1 64H1279" stroke="#253029" stroke-width="2"/>
+<path d="M1 22V1H22M1258 1H1279V22M1279 494V515H1258M22 515H1V494" fill="none" stroke="#f2c46d" stroke-width="3"/>
+<circle class="p" cx="38" cy="33" r="6" fill="#74e0a0"/><text class="t" x="60" y="39">WHAT YOUR RPC PROVIDER SEES</text>
+<text class="t ask" x="1244" y="39" text-anchor="end">WHICH ONE IS YOURS?</text><text class="t y hit" x="1244" y="39" text-anchor="end">ONLY YOU KNOW</text>
+<g class="row" style="animation-delay:0.00s"><text x="36" y="130"><tspan class="n">01</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">50 ETH to UNI</tspan></text></g>
+<g class="row" style="animation-delay:0.13s"><text x="36" y="176"><tspan class="n">02</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">2 WBTC to ETH</tspan></text></g>
+<g class="row" style="animation-delay:0.26s"><text x="36" y="222"><tspan class="n">03</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">400 AAVE to ETH</tspan></text></g>
+<g class="row" style="animation-delay:0.39s"><text x="36" y="268"><tspan class="n">04</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">200,000 USDT to ETH</tspan></text></g>
+<g class="hit"><rect x="2" y="283" width="1276" height="46" fill="#f2c46d" opacity=".16"/><rect x="2" y="283" width="5" height="46" fill="#f2c46d"/><text class="y" x="1244" y="314" text-anchor="end">yours</text></g>
+<g class="row" style="animation-delay:0.52s"><text x="36" y="314"><tspan class="n">05</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">40,000 USDC to ETH</tspan></text></g>
+<g class="row" style="animation-delay:0.65s"><text x="36" y="360"><tspan class="n">06</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">30,000 USDC to ETH</tspan></text></g>
+<g class="row" style="animation-delay:0.78s"><text x="36" y="406"><tspan class="n">07</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">3,000 AAVE to ETH</tspan></text></g>
+<g class="row" style="animation-delay:0.91s"><text x="36" y="452"><tspan class="n">08</tspan><tspan class="g" dx="26">quote</tspan><tspan dx="26">60 ETH to SHIB</tspan></text></g>
+</svg>
